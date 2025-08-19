@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "589245109585",
+    "project_id": "fleetio-69fb3",
+    "storage_bucket": "fleetio-69fb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589245109585:android:d5213a21066c5ffc87af70",
+        "android_client_info": {
+          "package_name": "com.example.fleet_io"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzmwdoSAOgCRtRLdZkTFGAZda79LfRvEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
